@@ -1,0 +1,102 @@
+﻿# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+**/[Bb]in/
+**/[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Pp]ublish/
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+*.ilk
+*.meta
+*.obj
+*.lib
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Assembly Info (auto-generated)
+**/AssemblyInfo.cs
+**/AssemblyAttributes.cs
+*.AssemblyInfo.cs
+*.AssemblyAttributes.cs
+*.GlobalUsings.g.cs
+*.g.cs
+
+# NuGet
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nupkg
+**/packages/repositories.config
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio
+**/.vs/
+*.rsuser
+*.sln.docstates
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# dotnet tool
+.dotnet/
+
+# Coverage
+coverage*.xml
+TestResults/
+
+# Publish / deployment
+out/
+publish/
+*.zip
+*.tar.gz
+
+# v2 / versioned output folders
+v2/
+V2/
+
+# Secrets & environment
+*.env
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Node (if frontend exists)
+node_modules/
+dist/
+.next/
+
+# Remove all cached files that should now be ignored
+git rm -r --cached .
+git add .
+git commit -m "Remove tracked files now covered by .gitignore"

@@ -1,0 +1,560 @@
+/* Auto-extracted static utility classes from AllOrders.tsx */
+.allorders-c1 {
+  @apply p-6 max-w-7xl mx-auto;
+}
+
+.allorders-c2 {
+  @apply flex items-center justify-between mb-6;
+}
+
+.allorders-c3 {
+  @apply text-2xl font-bold text-slate-800;
+}
+
+.allorders-c4 {
+  @apply text-sm text-slate-500 mt-0.5;
+}
+
+.allorders-c5 {
+  @apply flex items-center gap-2 bg-emerald-600 text-white px-4 py-2.5 rounded-lg text-sm font-medium transition;
+}
+
+.allorders-c6 {
+  @apply flex flex-wrap gap-3 mb-4;
+}
+
+.allorders-c7 {
+  @apply relative flex-1 min-w-[200px];
+}
+
+.allorders-status {
+  @apply px-2 py-0.5 rounded text-xs font-medium;
+  display: inline-block;
+  max-width: 160px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+}
+
+.allorders-status--active {
+  @apply bg-blue-100 text-blue-700;
+}
+
+.allorders-status--inprogress {
+  @apply bg-amber-100 text-amber-700;
+}
+
+.allorders-status--confirmed {
+  @apply bg-teal-100 text-teal-700;
+}
+
+.allorders-status--tentative {
+  @apply bg-purple-100 text-purple-700;
+}
+
+.allorders-status--completed {
+  @apply bg-emerald-100 text-emerald-700;
+}
+
+.allorders-status--onhold {
+  @apply bg-slate-100 text-slate-600;
+}
+
+.allorders-status--cancelled {
+  @apply bg-red-100 text-red-600;
+}
+
+.allorders-status--confirmed-site-visit {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.allorders-status--confirmed-agenda {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.allorders-status--office-based {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.allorders-status--out-of-office {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.allorders-status--preplanning {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.allorders-status--report-writing {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.allorders-status--schedule-local {
+  background: #1e3a8a;
+  color: #fff;
+}
+
+.allorders-status--tentative-site-visit {
+  background: #fef9c3;
+  color: #854d0e;
+}
+
+.allorders-status--training {
+  background: #fce7f3;
+  color: #be185d;
+}
+
+.allorders-status--travel {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.allorders-priority {
+  @apply px-4 py-3 text-xs font-medium;
+}
+
+.allorders-priority--high {
+  @apply text-red-600;
+}
+
+.allorders-priority--medium {
+  @apply text-amber-600;
+}
+
+.allorders-priority--low {
+  @apply text-emerald-600;
+}
+
+.allorders-priority--empty {
+  @apply text-slate-400;
+}
+
+.allorders-drawer-priority {
+  @apply px-2.5 py-0.5 rounded-full text-xs font-semibold border;
+}
+
+.allorders-drawer-priority--high {
+  @apply bg-red-50 border-red-200 text-red-600;
+}
+
+.allorders-drawer-priority--medium {
+  @apply bg-amber-50 border-amber-200 text-amber-600;
+}
+
+.allorders-drawer-priority--low {
+  @apply bg-emerald-50 border-emerald-200 text-emerald-600;
+}
+
+.allorders-entry-card {
+  @apply flex-1 rounded-xl p-3;
+}
+
+.allorders-entry-card--hold {
+  @apply bg-red-50 border border-red-200;
+}
+
+.allorders-entry-card--normal {
+  @apply bg-slate-50;
+}
+
+.allorders-entry-title {
+  @apply font-medium text-xs;
+}
+
+.allorders-entry-title--hold {
+  @apply text-red-700;
+}
+
+.allorders-entry-title--normal {
+  @apply text-slate-700;
+}
+
+.allorders-entry-duration {
+  @apply font-semibold text-xs shrink-0;
+}
+
+.allorders-entry-duration--hold {
+  @apply text-red-500;
+}
+
+.allorders-entry-duration--normal {
+  @apply text-emerald-600;
+}
+
+.allorders-c8 {
+  @apply absolute left-3 top-1/2 -translate-y-1/2 text-slate-400;
+}
+
+.allorders-c9 {
+  @apply w-full pl-9 pr-4 py-2 text-sm border border-slate-200 rounded-lg;
+}
+
+.allorders-c10 {
+  @apply border border-slate-200 rounded-lg px-3 py-2 text-sm;
+}
+
+.allorders-c11 {
+  @apply flex items-center gap-1.5 px-3 py-2 text-sm text-slate-500 border border-slate-200 rounded-lg transition;
+}
+
+.allorders-c12 {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden;
+}
+
+.allorders-c13 {
+  @apply w-full text-sm;
+}
+
+.allorders-c14 {
+  @apply bg-slate-50 border-b;
+}
+
+.allorders-c15 {
+  @apply text-left px-4 py-3 font-semibold text-slate-600 text-xs uppercase tracking-wide;
+}
+
+.allorders-c16 {
+  @apply text-center py-12 text-slate-400;
+}
+
+.allorders-c17 {
+  @apply border-b border-slate-100 transition-colors;
+}
+
+.allorders-c18 {
+  @apply px-4 py-3 font-mono text-xs text-indigo-600 font-medium;
+}
+
+.allorders-c19 {
+  @apply px-4 py-3 font-medium text-slate-800;
+}
+
+.allorders-c20 {
+  @apply px-4 py-3 text-slate-600;
+}
+
+.allorders-c21 {
+  @apply px-4 py-3 text-slate-500 text-xs;
+}
+
+.allorders-c22 {
+  @apply px-4 py-3 text-slate-600 text-xs;
+}
+
+.allorders-c23 {
+  @apply px-4 py-3;
+}
+
+.allorders-c24 {
+  @apply px-4 py-3 text-xs font-mono font-semibold text-slate-600;
+}
+
+.allorders-c25 {
+  @apply px-4 py-3 font-medium text-emerald-700;
+}
+
+.allorders-c26 {
+  @apply p-1.5 rounded text-slate-400 transition;
+}
+
+.allorders-c27 {
+  @apply flex items-center justify-between px-4 py-3 border-t bg-slate-50;
+}
+
+.allorders-c28 {
+  @apply text-xs text-slate-500;
+}
+
+.allorders-c29 {
+  @apply flex items-center gap-3;
+}
+
+.allorders-c30 {
+  @apply p-1.5 rounded transition;
+}
+
+.allorders-c31 {
+  @apply text-xs text-slate-600;
+}
+
+.allorders-c32 {
+  @apply fixed inset-0 bg-black/40 backdrop-blur-sm flex justify-end z-50;
+}
+
+.allorders-c33 {
+  @apply bg-white w-full max-w-xl h-full overflow-y-auto shadow-2xl flex flex-col;
+}
+
+.allorders-c34 {
+  @apply flex items-start justify-between px-6 py-5 border-b bg-slate-50 sticky top-0 z-10;
+}
+
+.allorders-c35 {
+  @apply flex flex-col gap-1.5 min-w-0 pr-4;
+}
+
+.allorders-c36 {
+  @apply font-mono text-xs text-indigo-500 font-semibold tracking-wider;
+}
+
+.allorders-c37 {
+  @apply text-xl font-bold text-slate-800 leading-tight;
+}
+
+.allorders-c38 {
+  @apply flex items-center gap-2 flex-wrap mt-0.5;
+}
+
+.allorders-c39 {
+  @apply px-2.5 py-0.5 rounded-full text-xs font-semibold bg-violet-50 border border-violet-200 text-violet-700;
+}
+
+.allorders-c40 {
+  @apply p-1.5 rounded-lg transition shrink-0;
+}
+
+.allorders-c41 {
+  @apply text-slate-500;
+}
+
+.allorders-c42 {
+  @apply p-6 space-y-6 flex-1;
+}
+
+.allorders-c43 {
+  @apply grid grid-cols-3 gap-3;
+}
+
+.allorders-c44 {
+  @apply bg-indigo-50 rounded-xl p-4 text-center;
+}
+
+.allorders-c45 {
+  @apply text-xs text-indigo-400 font-medium uppercase tracking-wide mb-1;
+}
+
+.allorders-c46 {
+  @apply text-3xl font-bold text-indigo-600;
+}
+
+.allorders-c47 {
+  @apply bg-emerald-50 rounded-xl p-4 text-center;
+}
+
+.allorders-c48 {
+  @apply text-xs text-emerald-400 font-medium uppercase tracking-wide mb-1;
+}
+
+.allorders-c49 {
+  @apply text-2xl font-bold text-emerald-600;
+}
+
+.allorders-c50 {
+  @apply bg-slate-50 rounded-xl p-4 text-center;
+}
+
+.allorders-c51 {
+  @apply text-xs text-slate-400 font-medium uppercase tracking-wide mb-1;
+}
+
+.allorders-c52 {
+  @apply text-2xl font-bold text-slate-700;
+}
+
+.allorders-c53 {
+  @apply flex items-center gap-2 bg-orange-50 border border-orange-200 rounded-xl px-4 py-3;
+}
+
+.allorders-c54 {
+  @apply inline-flex items-center justify-center w-6 h-6 rounded-full bg-orange-500 text-white text-xs font-bold shrink-0;
+}
+
+.allorders-c55 {
+  @apply text-sm font-medium text-orange-700;
+}
+
+.allorders-c56 {
+  @apply text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2;
+}
+
+.allorders-c57 {
+  @apply grid grid-cols-2 gap-x-6 gap-y-3 bg-slate-50 rounded-xl p-4 text-sm;
+}
+
+.allorders-c58 {
+  @apply text-xs text-slate-400 mb-0.5;
+}
+
+.allorders-c59 {
+  @apply font-medium text-slate-700;
+}
+
+.allorders-c60 {
+  @apply bg-amber-50 border border-amber-200 rounded-xl p-4 space-y-3 text-sm;
+}
+
+.allorders-c61 {
+  @apply text-xs text-amber-600 mb-0.5;
+}
+
+.allorders-c62 {
+  @apply mt-1 text-xs text-slate-500 leading-relaxed;
+}
+
+.allorders-c63 {
+  @apply text-sm text-slate-600 bg-slate-50 rounded-xl p-4 leading-relaxed whitespace-pre-wrap;
+}
+
+.allorders-c64 {
+  @apply text-slate-400 text-sm bg-slate-50 rounded-xl p-4;
+}
+
+.allorders-c65 {
+  @apply space-y-2;
+}
+
+.allorders-c66 {
+  @apply flex gap-3 text-sm;
+}
+
+.allorders-c67 {
+  @apply w-16 shrink-0 text-xs text-slate-400 pt-3;
+}
+
+.allorders-c68 {
+  @apply flex items-start justify-between gap-2;
+}
+
+.allorders-c69 {
+  @apply text-slate-500 text-xs mt-1;
+}
+
+.allorders-c70 {
+  @apply text-amber-600 text-xs mt-1;
+}
+
+/* Extracted variant rules */
+.allorders-c5:hover {
+  @apply bg-emerald-700;
+}
+
+.allorders-c5:disabled {
+  @apply opacity-60;
+}
+
+.allorders-c9:focus {
+  @apply outline-none;
+}
+
+.allorders-c9:focus {
+  @apply ring-2;
+}
+
+.allorders-c9:focus {
+  @apply ring-indigo-400;
+}
+
+.allorders-c10:focus {
+  @apply outline-none;
+}
+
+.allorders-c10:focus {
+  @apply ring-2;
+}
+
+.allorders-c10:focus {
+  @apply ring-indigo-400;
+}
+
+.allorders-c11:hover {
+  @apply text-slate-700;
+}
+
+.allorders-c11:hover {
+  @apply bg-slate-50;
+}
+
+.allorders-c17:hover {
+  @apply bg-slate-50;
+}
+
+.allorders-c26:hover {
+  @apply bg-indigo-50;
+}
+
+.allorders-c26:hover {
+  @apply text-indigo-600;
+}
+
+.allorders-c30:hover {
+  @apply bg-slate-200;
+}
+
+.allorders-c30:disabled {
+  @apply opacity-40;
+}
+
+.allorders-c40:hover {
+  @apply bg-slate-200;
+}
+
+/* === Time Entry History Timeline === */
+
+.allorders-timeline-header {
+  @apply flex items-center gap-2 mb-4 pb-2 border-b border-slate-100;
+}
+
+.allorders-timeline-header-accent {
+  @apply block w-0.5 h-4 rounded-full bg-indigo-500 shrink-0;
+}
+
+.allorders-timeline-header-title {
+  @apply text-xs font-bold text-slate-600 uppercase tracking-widest flex-1;
+}
+
+.allorders-timeline-header-badge {
+  @apply inline-flex items-center justify-center h-5 px-1.5 rounded-full bg-indigo-100 text-indigo-600 text-xs font-bold;
+}
+
+.allorders-timeline {
+  @apply flex flex-col;
+}
+
+.allorders-timeline-item {
+  @apply flex text-sm pb-2;
+}
+
+.allorders-timeline-item:last-child {
+  @apply pb-0;
+}
+
+.allorders-timeline-spine {
+  @apply flex flex-col items-center mx-2 shrink-0;
+}
+
+.allorders-timeline-dot {
+  @apply w-2.5 h-2.5 rounded-full border-2 shrink-0 mt-2.5;
+}
+
+.allorders-timeline-dot--normal {
+  @apply bg-white border-indigo-400;
+}
+
+.allorders-timeline-dot--hold {
+  @apply bg-red-100 border-red-400;
+}
+
+.allorders-timeline-line {
+  @apply w-px flex-1 bg-slate-200 mt-1;
+}
+
+.allorders-timeline-item:last-child .allorders-timeline-line {
+  display: none;
+}
+

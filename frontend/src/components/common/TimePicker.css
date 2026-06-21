@@ -1,0 +1,111 @@
+/* ─────────────────────────────────────────────────────
+   TimePicker — clock-only (no calendar)
+───────────────────────────────────────────────────── */
+
+.tp-root {
+  @apply flex flex-col items-center gap-2;
+  width: 190px;
+}
+
+/* Digital display */
+.tp-display {
+  @apply flex items-center gap-1;
+}
+
+.tp-seg {
+  @apply text-xl font-bold px-2 py-1 rounded-lg transition leading-none;
+}
+
+.tp-seg--active {
+  @apply bg-indigo-100 text-indigo-600;
+}
+
+.tp-seg:not(.tp-seg--active):not(.tp-seg--edit) {
+  @apply text-slate-400 hover:bg-slate-100;
+}
+
+.tp-seg--edit {
+  @apply text-xl font-bold px-1 py-1 rounded-lg bg-indigo-50 text-indigo-600
+         border-0 outline-none w-12 text-center leading-none;
+}
+
+.tp-colon {
+  @apply text-xl font-bold text-slate-400 leading-none;
+}
+
+.tp-ampm {
+  @apply flex flex-col border border-slate-200 rounded-lg overflow-hidden text-[11px] ml-1;
+}
+
+.tp-ampm-btn {
+  @apply px-2 py-0.5 font-semibold transition;
+}
+
+.tp-ampm-btn--on {
+  @apply bg-indigo-500 text-white;
+}
+
+.tp-ampm-btn:not(.tp-ampm-btn--on) {
+  @apply text-slate-400 hover:bg-slate-50;
+}
+
+/* SVG Dial */
+.tp-dial {
+  width: 190px;
+  height: 190px;
+  display: block;
+}
+
+.tp-track {
+  fill: #f1f5f9; /* slate-100 */
+}
+
+.tp-hand {
+  stroke: #818cf8; /* indigo-400 */
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.tp-center {
+  fill: #6366f1; /* indigo-500 */
+}
+
+.tp-tip {
+  fill: #6366f1; /* indigo-500 */
+}
+
+.tp-num-group {
+  cursor: pointer;
+}
+
+.tp-num-bg {
+  fill: transparent;
+  transition: fill 0.1s;
+}
+
+.tp-num-group:hover .tp-num-bg {
+  fill: #e0e7ff; /* indigo-100 */
+}
+
+.tp-num-bg--on {
+  fill: #6366f1; /* indigo-500 */
+}
+
+.tp-num {
+  font-size: 10px;
+  fill: #475569; /* slate-600 */
+  font-family: inherit;
+  pointer-events: none;
+}
+
+.tp-num--on {
+  font-size: 10px;
+  fill: #ffffff;
+  font-weight: 600;
+  font-family: inherit;
+  pointer-events: none;
+}
+
+.tp-hint {
+  @apply text-[10px] text-slate-400 tracking-wide uppercase;
+}

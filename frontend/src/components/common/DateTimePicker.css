@@ -1,0 +1,164 @@
+/* ─────────────────────────────────────────────────────
+   DateTimePicker
+───────────────────────────────────────────────────── */
+
+.dtp-root {
+  @apply w-full;
+}
+
+.dtp-panels {
+  @apply flex gap-5;
+}
+
+/* ── Calendar ── */
+
+.dtp-calendar {
+  @apply flex-1 min-w-0;
+}
+
+.dtp-cal-nav {
+  @apply flex items-center justify-between mb-2 px-0.5;
+}
+
+.dtp-nav-btn {
+  @apply p-1 rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-600 transition;
+}
+
+.dtp-cal-month {
+  @apply text-xs font-semibold text-slate-700;
+}
+
+.dtp-cal-grid {
+  @apply grid grid-cols-7 gap-0.5;
+}
+
+.dtp-cal-hdr {
+  @apply text-center text-[10px] font-semibold text-slate-400 py-1;
+}
+
+.dtp-cal-day {
+  @apply w-full aspect-square flex items-center justify-center text-xs rounded-full
+         text-slate-600 transition hover:bg-indigo-50 hover:text-indigo-600;
+}
+
+.dtp-cal-day--sel {
+  @apply bg-indigo-500 text-white font-semibold hover:bg-indigo-500 hover:text-white;
+}
+
+.dtp-cal-day--other {
+  @apply text-slate-300 hover:text-slate-400;
+}
+
+.dtp-cal-day--today {
+  @apply font-bold text-indigo-500 ring-1 ring-inset ring-indigo-300;
+}
+
+/* ── Clock ── */
+
+.dtp-clock {
+  @apply flex flex-col items-center gap-2 shrink-0;
+  width: 190px;
+}
+
+.dtp-clock-display {
+  @apply flex items-center gap-1;
+}
+
+.dtp-seg {
+  @apply text-2xl font-bold px-2 py-1 rounded-lg transition leading-none;
+}
+
+.dtp-seg--active {
+  @apply bg-indigo-100 text-indigo-600;
+}
+
+.dtp-seg:not(.dtp-seg--active) {
+  @apply text-slate-400 hover:bg-slate-100;
+}
+
+.dtp-seg-colon {
+  @apply text-2xl font-bold text-slate-400 leading-none;
+}
+
+.dtp-seg--edit {
+  @apply text-2xl font-bold px-1 py-1 rounded-lg bg-indigo-50 text-indigo-600 border-0 outline-none w-14 text-center leading-none;
+}
+
+.dtp-ampm {
+  @apply flex flex-col border border-slate-200 rounded-lg overflow-hidden text-[11px] ml-1;
+}
+
+.dtp-ampm-btn {
+  @apply px-2 py-0.5 font-semibold transition;
+}
+
+.dtp-ampm-btn--active {
+  @apply bg-indigo-500 text-white;
+}
+
+.dtp-ampm-btn:not(.dtp-ampm-btn--active) {
+  @apply text-slate-400 hover:bg-slate-50;
+}
+
+/* ── SVG Dial ── */
+
+.dtp-dial {
+  width: 190px;
+  height: 190px;
+  display: block;
+}
+
+.dtp-dial-track {
+  fill: #f1f5f9; /* slate-100 */
+}
+
+.dtp-dial-hand {
+  stroke: #818cf8; /* indigo-400 */
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.dtp-dial-center {
+  fill: #6366f1; /* indigo-500 */
+}
+
+.dtp-dial-tip {
+  fill: #6366f1; /* indigo-500 */
+}
+
+/* number groups */
+.dtp-num-group {
+  cursor: pointer;
+}
+
+.dtp-num-bg {
+  fill: transparent;
+  transition: fill 0.1s;
+}
+
+.dtp-num-group:hover .dtp-num-bg {
+  fill: #e0e7ff; /* indigo-100 */
+}
+
+.dtp-num-bg--on {
+  fill: #6366f1; /* indigo-500 */
+}
+
+.dtp-num {
+  font-size: 10px;
+  fill: #475569; /* slate-600 */
+  font-family: inherit;
+  pointer-events: none;
+}
+
+.dtp-num--on {
+  font-size: 10px;
+  fill: #ffffff;
+  font-weight: 600;
+  font-family: inherit;
+  pointer-events: none;
+}
+
+.dtp-hint {
+  @apply text-[10px] text-slate-400 tracking-wide uppercase;
+}

@@ -1,0 +1,690 @@
+/* Auto-extracted static utility classes from TimeEntry.tsx */
+.timeentry-c1 {
+  @apply p-6 max-w-7xl mx-auto;
+}
+
+.timeentry-c2 {
+  @apply flex items-center justify-between mb-6;
+}
+
+.timeentry-c3 {
+  @apply text-2xl font-bold text-slate-800;
+}
+
+.timeentry-c4 {
+  @apply text-sm text-slate-500 mt-0.5;
+}
+
+.timeentry-c5 {
+  @apply flex items-center gap-2 bg-indigo-600 text-white px-4 py-2.5 rounded-lg text-sm font-medium transition;
+}
+
+.timeentry-c6 {
+  @apply grid grid-cols-1 gap-6;
+}
+
+.timeentry-c7 {
+  /* variants extracted */
+}
+
+.timeentry-c8 {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-5;
+}
+
+.timeentry-c9 {
+  @apply font-semibold text-slate-800 mb-4;
+}
+
+.timeentry-c10 {
+  @apply space-y-3;
+}
+
+.timeentry-c11 {
+  @apply label;
+}
+
+.timeentry-day-header {
+  @apply px-3 py-2 text-center font-medium;
+}
+
+.timeentry-day-header--today {
+  @apply text-indigo-600;
+}
+
+.timeentry-day-header--normal {
+  @apply text-slate-500;
+}
+
+.timeentry-day-number {
+  @apply text-base;
+}
+
+.timeentry-day-number--today {
+  @apply bg-indigo-600 text-white rounded-full w-7 h-7 flex items-center justify-center mx-auto;
+}
+
+.timeentry-timer-card {
+  @apply flex items-center gap-4 px-5 py-4 rounded-xl border shadow-sm transition-all duration-300;
+}
+
+.timeentry-timer-card--running {
+  @apply bg-indigo-50 border-indigo-200;
+}
+
+.timeentry-timer-card--paused {
+  @apply bg-amber-50 border-amber-200;
+}
+
+.timeentry-timer-dot {
+  @apply w-2.5 h-2.5 rounded-full shrink-0;
+}
+
+.timeentry-timer-dot--running {
+  @apply bg-indigo-500 animate-pulse;
+}
+
+.timeentry-timer-dot--paused {
+  @apply bg-amber-400;
+}
+
+.timeentry-timer-state {
+  @apply text-xs mt-0.5 font-medium;
+}
+
+.timeentry-timer-state--running {
+  @apply text-indigo-500;
+}
+
+.timeentry-timer-state--paused {
+  @apply text-amber-600;
+}
+
+.timeentry-timer-elapsed {
+  @apply font-mono text-2xl font-bold tabular-nums shrink-0;
+}
+
+.timeentry-timer-elapsed--running {
+  @apply text-indigo-600;
+}
+
+.timeentry-timer-elapsed--paused {
+  @apply text-amber-500;
+}
+
+.timeentry-chevron {
+  @apply text-slate-400 transition-transform duration-200;
+}
+
+.timeentry-chevron--open {
+  @apply rotate-180;
+}
+
+.timeentry-page-btn {
+  @apply w-7 h-7 text-xs rounded-lg border transition;
+}
+
+.timeentry-page-btn--active {
+  @apply bg-indigo-600 text-white border-indigo-600;
+}
+
+.timeentry-page-btn--inactive {
+  @apply border-slate-200 text-slate-600;
+}
+
+.timeentry-page-btn--inactive:hover {
+  @apply bg-white;
+}
+
+.timeentry-input--error {
+  @apply border-red-400;
+}
+
+.timeentry-edit-reason {
+  @apply resize-none;
+}
+
+.timeentry-c12 {
+  @apply input;
+}
+
+.timeentry-c13 {
+  @apply w-full flex items-center justify-center gap-2 bg-indigo-600 text-white py-2.5 rounded-lg text-sm font-medium transition;
+}
+
+.timeentry-c14 {
+  /* variants extracted */
+}
+
+.timeentry-c15 {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200;
+}
+
+.timeentry-c16 {
+  @apply flex items-center justify-between px-5 py-4 border-b;
+}
+
+.timeentry-c17 {
+  @apply p-1.5 rounded transition;
+}
+
+.timeentry-c18 {
+  @apply text-base font-semibold text-slate-700;
+}
+
+.timeentry-c19 {
+  @apply ml-3 text-xs text-slate-400 font-normal text-emerald-600;
+}
+
+.timeentry-c20 {
+  @apply text-emerald-600 font-medium;
+}
+
+.timeentry-c21 {
+  @apply w-full text-xs table-fixed;
+}
+
+.timeentry-c22 {
+  @apply border-b bg-slate-50;
+}
+
+.timeentry-c23 {
+  @apply px-2 py-2 align-top border-r w-[14.28%];
+}
+
+.timeentry-c24 {
+  @apply space-y-1.5 min-h-[180px] max-h-[336px] overflow-y-auto pr-0.5 [&::-webkit-scrollbar]:w-1 [&::-webkit-scrollbar-track]:bg-slate-100 [&::-webkit-scrollbar-track]:rounded-full [&::-webkit-scrollbar-thumb]:bg-indigo-300 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb:hover]:bg-indigo-400;
+}
+
+.timeentry-c25 {
+  @apply bg-indigo-50 rounded p-1.5 relative;
+}
+
+.timeentry-c26 {
+  @apply font-medium text-indigo-700 truncate;
+}
+
+.timeentry-c27 {
+  @apply text-slate-500 truncate;
+}
+
+.timeentry-c28 {
+  @apply absolute top-1 right-1 hidden gap-1;
+}
+
+.timeentry-c29 {
+  @apply p-0.5 bg-white rounded shadow;
+}
+
+.timeentry-c30 {
+  @apply p-0.5 bg-white rounded shadow text-red-500;
+}
+
+.timeentry-c31 {
+  @apply mt-6 space-y-3;
+}
+
+.timeentry-c32 {
+  @apply min-w-0 flex-1;
+}
+
+.timeentry-c33 {
+  @apply flex items-center gap-2 flex-wrap;
+}
+
+.timeentry-c34 {
+  @apply font-mono font-bold text-sm text-indigo-700;
+}
+
+.timeentry-c35 {
+  @apply text-slate-400 text-xs;
+}
+
+.timeentry-c36 {
+  @apply font-medium text-slate-700 text-sm;
+}
+
+.timeentry-c37 {
+  @apply text-slate-500 text-xs;
+}
+
+.timeentry-c38 {
+  @apply flex items-center gap-2 shrink-0;
+}
+
+.timeentry-c39 {
+  @apply flex items-center gap-1.5 px-3 py-1.5 bg-amber-100 text-amber-700 rounded-lg text-xs font-medium transition;
+}
+
+.timeentry-c40 {
+  @apply flex items-center gap-1.5 px-3 py-1.5 bg-emerald-100 text-emerald-700 rounded-lg text-xs font-medium transition;
+}
+
+.timeentry-c41 {
+  @apply flex items-center gap-1.5 px-3 py-1.5 bg-red-100 text-red-700 rounded-lg text-xs font-medium transition;
+}
+
+.timeentry-c42 {
+  @apply p-1.5 text-slate-400 rounded-lg transition;
+}
+
+.timeentry-c43 {
+  @apply mt-6 flex items-center gap-3;
+}
+
+.timeentry-c44 {
+  @apply relative;
+}
+
+.timeentry-c45 {
+  @apply absolute left-3 top-1/2 -translate-y-1/2 text-slate-400;
+}
+
+.timeentry-c46 {
+  @apply pl-8 pr-8 py-2 text-sm border border-slate-200 rounded-lg w-72;
+}
+
+.timeentry-c47 {
+  @apply absolute right-2 top-1/2 -translate-y-1/2 text-slate-400;
+}
+
+.timeentry-c48 {
+  @apply mt-3 bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden;
+}
+
+.timeentry-c49 {
+  @apply w-full flex items-center justify-between px-6 py-3 bg-slate-50 border-b transition;
+}
+
+.timeentry-c50 {
+  @apply text-xl font-bold text-slate-800;
+}
+
+.timeentry-c51 {
+  @apply flex items-center gap-4 px-6 py-2 bg-slate-50 border-b text-xs font-medium text-slate-400 uppercase tracking-wide;
+}
+
+.timeentry-c52 {
+  @apply w-32 shrink-0;
+}
+
+.timeentry-c53 {
+  @apply w-48 shrink-0;
+}
+
+.timeentry-c54 {
+  @apply flex-1 min-w-0;
+}
+
+.timeentry-c55 {
+  @apply w-24 shrink-0 text-right;
+}
+
+.timeentry-c56 {
+  @apply w-16 shrink-0;
+}
+
+.timeentry-c57 {
+  @apply divide-y;
+}
+
+.timeentry-c58 {
+  @apply text-center py-10 text-slate-400 text-sm;
+}
+
+.timeentry-c59 {
+  @apply flex items-center gap-4 px-6 py-3 text-sm;
+}
+
+.timeentry-c60 {
+  @apply text-xs font-mono text-indigo-600 font-semibold;
+}
+
+.timeentry-c61 {
+  @apply text-xs text-slate-400 mt-0.5;
+}
+
+.timeentry-c62 {
+  @apply font-medium text-slate-700 truncate;
+}
+
+.timeentry-c63 {
+  @apply text-slate-400 text-xs truncate;
+}
+
+.timeentry-c64 {
+  @apply text-slate-500 text-xs truncate block;
+}
+
+.timeentry-c65 {
+  @apply text-slate-300 text-xs;
+}
+
+.timeentry-c66 {
+  @apply text-emerald-600 font-semibold;
+}
+
+.timeentry-c67 {
+  @apply w-16 flex gap-1 shrink-0 justify-end;
+}
+
+.timeentry-c68 {
+  @apply p-1.5 rounded text-slate-400;
+}
+
+.timeentry-c69 {
+  @apply p-1.5 rounded text-slate-400;
+}
+
+.timeentry-c70 {
+  @apply flex items-center justify-between px-6 py-3 border-t bg-slate-50;
+}
+
+.timeentry-c71 {
+  @apply text-xs text-slate-400;
+}
+
+.timeentry-c72 {
+  @apply flex items-center gap-2;
+}
+
+.timeentry-c73 {
+  @apply px-3 py-1.5 text-xs rounded-lg border border-slate-200 transition;
+}
+
+.timeentry-c74 {
+  @apply fixed z-[9999] w-56 bg-slate-800 text-white text-xs rounded-xl p-3 shadow-2xl pointer-events-none;
+}
+
+.timeentry-c75 {
+  @apply font-semibold text-indigo-300 mb-1;
+}
+
+.timeentry-c76 {
+  @apply text-slate-200 leading-relaxed;
+}
+
+.timeentry-c77 {
+  @apply text-slate-400;
+}
+
+.timeentry-c78 {
+  @apply text-emerald-400 font-semibold mt-1;
+}
+
+.timeentry-c79 {
+  @apply text-slate-400 mt-1.5 pt-1.5 border-t border-slate-700 leading-relaxed;
+}
+
+.timeentry-c80 {
+  @apply absolute top-full left-4 border-[5px] border-transparent border-t-slate-800;
+}
+
+.timeentry-c81 {
+  @apply fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-50 p-4;
+}
+
+.timeentry-c82 {
+  @apply bg-white rounded-2xl shadow-2xl w-full max-w-2xl flex flex-col max-h-[90vh];
+}
+
+.timeentry-c83 {
+  @apply flex items-center justify-between px-6 py-4 border-b;
+}
+
+.timeentry-c84 {
+  @apply font-semibold text-slate-800;
+}
+
+.timeentry-c85 {
+  @apply p-6 space-y-4 overflow-y-auto flex-1;
+}
+
+.timeentry-c86 {
+  @apply text-red-500 text-xs mt-1;
+}
+
+.timeentry-c87 {
+  @apply grid grid-cols-2 gap-3;
+}
+
+.timeentry-c88 {
+  @apply flex flex-col gap-4;
+}
+
+.timeentry-tp-row {
+  @apply flex gap-8 justify-center flex-wrap;
+}
+
+.timeentry-tp-cell {
+  @apply flex flex-col items-center gap-1;
+}
+
+.timeentry-dur-row {
+  @apply flex items-center gap-3;
+}
+
+.timeentry-dur-unit {
+  @apply text-sm text-slate-500;
+}
+
+.timeentry-c89 {
+  @apply text-red-500 text-xs mt-1 col-span-2;
+}
+
+.timeentry-c90 {
+  @apply input bg-slate-50 cursor-not-allowed text-slate-500;
+}
+
+.timeentry-c91 {
+  @apply input resize-none;
+}
+
+.timeentry-c92 {
+  @apply flex justify-end gap-3 px-6 py-4 border-t;
+}
+
+.timeentry-c93 {
+  @apply px-4 py-2 text-sm rounded-lg border border-slate-200;
+}
+
+.timeentry-c94 {
+  @apply px-5 py-2 text-sm bg-indigo-600 text-white rounded-lg font-medium transition;
+}
+
+.timeentry-c95 {
+  @apply bg-white rounded-2xl shadow-2xl w-full max-w-sm;
+}
+
+.timeentry-c96 {
+  @apply px-6 py-5 space-y-3;
+}
+
+.timeentry-c97 {
+  @apply text-sm text-slate-500;
+}
+
+.timeentry-c98 {
+  @apply bg-red-50 border border-red-100 rounded-xl p-4 space-y-2 text-sm;
+}
+
+.timeentry-c99 {
+  @apply text-slate-400 w-20 shrink-0;
+}
+
+.timeentry-c100 {
+  @apply font-mono font-semibold text-indigo-600;
+}
+
+.timeentry-c101 {
+  @apply font-medium text-slate-700;
+}
+
+.timeentry-c102 {
+  @apply text-slate-500;
+}
+
+.timeentry-c103 {
+  @apply font-semibold text-emerald-600;
+}
+
+.timeentry-c104 {
+  @apply px-5 py-2 text-sm bg-red-600 text-white rounded-lg font-medium transition;
+}
+
+.timeentry-c105 {
+  @apply fixed inset-0 bg-black/40 flex items-center justify-center z-50 p-4;
+}
+
+.timeentry-c106 {
+  @apply bg-white rounded-xl shadow-xl w-full max-w-sm p-6;
+}
+
+.timeentry-c107 {
+  @apply font-semibold text-slate-800 mb-3;
+}
+
+.timeentry-c108 {
+  @apply input resize-none mb-4;
+}
+
+.timeentry-c109 {
+  @apply flex gap-2 justify-end;
+}
+
+.timeentry-c110 {
+  @apply px-4 py-2 text-sm border rounded-lg;
+}
+
+.timeentry-c111 {
+  @apply px-4 py-2 text-sm bg-red-600 text-white rounded-lg font-medium;
+}
+
+/* Extracted variant rules */
+.timeentry-c5:hover {
+  @apply bg-indigo-700;
+}
+
+.timeentry-c13:hover {
+  @apply bg-indigo-700;
+}
+
+.timeentry-c13:disabled {
+  @apply opacity-50;
+}
+
+.timeentry-c17:hover {
+  @apply bg-slate-100;
+}
+
+.timeentry-c23:last-child {
+  @apply border-0;
+}
+
+.group:hover .timeentry-c28 {
+  @apply flex;
+}
+
+.timeentry-c39:hover {
+  @apply bg-amber-200;
+}
+
+.timeentry-c40:hover {
+  @apply bg-emerald-200;
+}
+
+.timeentry-c41:hover {
+  @apply bg-red-200;
+}
+
+.timeentry-c42:hover {
+  @apply bg-slate-200;
+}
+
+.timeentry-c42:hover {
+  @apply text-slate-600;
+}
+
+.timeentry-c46:focus {
+  @apply outline-none;
+}
+
+.timeentry-c46:focus {
+  @apply ring-2;
+}
+
+.timeentry-c46:focus {
+  @apply ring-indigo-400;
+}
+
+.timeentry-c47:hover {
+  @apply text-slate-600;
+}
+
+.timeentry-c49:hover {
+  @apply bg-slate-100;
+}
+
+.timeentry-c59:hover {
+  @apply bg-slate-50;
+}
+
+.timeentry-c68:hover {
+  @apply bg-amber-50;
+}
+
+.timeentry-c68:hover {
+  @apply text-amber-600;
+}
+
+.timeentry-c69:hover {
+  @apply bg-red-50;
+}
+
+.timeentry-c69:hover {
+  @apply text-red-600;
+}
+
+.timeentry-c73:hover {
+  @apply bg-white;
+}
+
+.timeentry-c73:disabled {
+  @apply opacity-40;
+}
+
+.timeentry-c73:disabled {
+  @apply cursor-not-allowed;
+}
+
+.timeentry-c93:hover {
+  @apply bg-slate-50;
+}
+
+.timeentry-c94:hover {
+  @apply bg-indigo-700;
+}
+
+.timeentry-c104:hover {
+  @apply bg-red-700;
+}
+
+.timeentry-c110:hover {
+  @apply bg-slate-50;
+}
+
+.timeentry-c111:hover {
+  @apply bg-red-700;
+}
+
+@media (min-width: 1280px) {
+  .timeentry-c6 {
+    @apply grid-cols-3;
+  }
+  .timeentry-c7 {
+    @apply col-span-1;
+  }
+  .timeentry-c14 {
+    @apply col-span-2;
+  }
+}
+

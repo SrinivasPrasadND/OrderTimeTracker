@@ -1,0 +1,198 @@
+﻿using Dapper;
+using OrderOperations.API.Data;
+using OrderOperations.API.DTOs;
+using OrderOperations.API.Models;
+
+namespace OrderOperations.API.Services;
+
+public interface IOrderService
+{
+    Task<List<Order>> GetOrdersAsync(int? agentId);  // null = all (manager)
+    Task<Order?> GetOrderByIdAsync(int orderId, int? agentId);
+    Task<Order> CreateOrderAsync(CreateOrderRequest dto, int agentId);
+    Task<Order?> UpdateOrderAsync(UpdateOrderRequest dto, int agentId, string role);
+    Task<bool> DeleteOrderAsync(int orderId, int agentId, string role);
+    Task<List<Order>> GetAllOrdersForAgentAsync(int agentId);
+    Task<PagedResult<Order>> GetOrdersPagedAsync(int page, int pageSize, string? search, string? status, string? region, int? agentId, int? priority = null, int? objective = null, string? orderType = null);
+    Task<Order?> RelaunchOrderAsync(int orderId, string newStatus, int agentId, string role);
+}
+
+public class OrderService : IOrderService
+{
+    private readonly DapperContext _db;
+
+    public OrderService(DapperContext db) => _db = db;
+
+    public async Task<List<Order>> GetOrdersAsync(int? agentId)
+    {
+        using var conn = _db.CreateConnection();
+        var sql = @"SELECT o.*, u.FullName AS AgentName,
+                      ISNULL((SELECT SUM(DurationMinutes) FROM TimeEntries WHERE OrderID = o.OrderID), 0) AS TotalTimeMinutes
+                   FROM Orders o INNER JOIN Users u ON o.AgentID = u.UserID
+                   WHERE (@AgentID IS NULL OR o.AgentID = @AgentID)
+                   ORDER BY o.CreatedAt DESC";
+        var result = await conn.QueryAsync<Order>(sql, new { AgentID = agentId });
+        return result.ToList();
+    }
+
+    public async Task<List<Order>> GetAllOrdersForAgentAsync(int agentId)
+    {
+        using var conn = _db.CreateConnection();
+        var result = await conn.QueryAsync<Order>(
+            "SELECT OrderID, OrderNumber, ClientName FROM Orders WHERE AgentID = @agentId AND Status NOT IN ('Cancelled') ORDER BY DueDate DESC",
+            new { agentId });
+        return result.ToList();
+    }
+
+    public async Task<Order?> GetOrderByIdAsync(int orderId, int? agentId)
+    {
+        using var conn = _db.CreateConnection();
+        return await conn.QuerySingleOrDefaultAsync<Order>(
+            @"SELECT o.*, u.FullName AS AgentName,
+                ISNULL((SELECT SUM(DurationMinutes) FROM TimeEntries WHERE OrderID = o.OrderID), 0) AS TotalTimeMinutes
+              FROM Orders o INNER JOIN Users u ON o.AgentID = u.UserID
+              WHERE o.OrderID = @orderId AND (@AgentID IS NULL OR o.AgentID = @AgentID)",
+            new { orderId, AgentID = agentId });
+    }
+
+    public async Task<Order> CreateOrderAsync(CreateOrderRequest dto, int agentId)
+    {
+        using var conn = _db.CreateConnection();
+
+        // Use provided order number or auto-generate: ORD-YYYY-NNNN
+        var year = DateTime.UtcNow.Year;
+        string orderNumber;
+        if (!string.IsNullOrWhiteSpace(dto.OrderNumber))
+        {
+            orderNumber = dto.OrderNumber.Trim();
+        }
+        else
+        {
+            var count = await conn.ExecuteScalarAsync<int>(
+                "SELECT COUNT(*) FROM Orders WHERE YEAR(CreatedAt) = @year", new { year });
+            orderNumber = $"ORD-{year}-{(count + 1):D4}";
+        }
+
+        var sql = @"INSERT INTO Orders 
+                    (OrderNumber,AgentID,ClientName,Location,Region,OrderType,DueDate,ScheduledDate,Status,Priority,FERequired,RiskTime,Notes,TIV,RelaunchedCount,Objective)
+                    VALUES (@OrderNumber,@AgentID,@ClientName,@Location,@Region,@OrderType,@DueDate,@ScheduledDate,@Status,@Priority,@FERequired,@RiskTime,@Notes,@TIV,@RelaunchedCount,@Objective);
+                    SELECT CAST(SCOPE_IDENTITY() AS INT);";
+
+        var id = await conn.ExecuteScalarAsync<int>(sql, new
+        {
+            OrderNumber = orderNumber,
+            AgentID = agentId,
+            dto.ClientName, dto.Location, dto.Region, dto.OrderType,
+            dto.DueDate, dto.ScheduledDate, dto.Status, dto.Priority,
+            dto.FERequired, dto.RiskTime, dto.Notes,
+            dto.TIV, dto.RelaunchedCount,
+            Objective = dto.Objective.HasValue ? (int?)dto.Objective.Value : null
+        });
+
+        return (await GetOrderByIdAsync(id, null))!;
+    }
+
+    public async Task<Order?> UpdateOrderAsync(UpdateOrderRequest dto, int agentId, string role)
+    {
+        using var conn = _db.CreateConnection();
+
+        // Agents can only update their own orders
+        var existing = role == "Agent"
+            ? await GetOrderByIdAsync(dto.OrderID, agentId)
+            : await GetOrderByIdAsync(dto.OrderID, null);
+
+        if (existing == null) return null;
+
+        await conn.ExecuteAsync(@"
+            UPDATE Orders SET
+                ClientName=@ClientName, Location=@Location, Region=@Region, OrderType=@OrderType,
+                DueDate=@DueDate, ScheduledDate=@ScheduledDate, Status=@Status, Priority=@Priority,
+                FERequired=@FERequired, RiskTime=@RiskTime, Notes=@Notes,
+                TIV=@TIV, RelaunchedCount=@RelaunchedCount, Objective=@Objective,
+                UpdatedAt=GETUTCDATE()
+            WHERE OrderID=@OrderID",
+            new
+            {
+                dto.OrderID, dto.ClientName, dto.Location, dto.Region, dto.OrderType,
+                dto.DueDate, dto.ScheduledDate, dto.Status, dto.Priority,
+                dto.FERequired, dto.RiskTime, dto.Notes,
+                dto.TIV, dto.RelaunchedCount,
+                Objective = dto.Objective.HasValue ? (int?)dto.Objective.Value : null
+            });
+
+        return await GetOrderByIdAsync(dto.OrderID, null);
+    }
+
+    public async Task<bool> DeleteOrderAsync(int orderId, int agentId, string role)
+    {
+        using var conn = _db.CreateConnection();
+        var existing = role == "Agent"
+            ? await GetOrderByIdAsync(orderId, agentId)
+            : await GetOrderByIdAsync(orderId, null);
+
+        if (existing == null) return false;
+
+        await conn.ExecuteAsync("DELETE FROM TimeEntries WHERE OrderID = @orderId", new { orderId });
+        await conn.ExecuteAsync("DELETE FROM TimerSessions WHERE OrderID = @orderId", new { orderId });
+        var rows = await conn.ExecuteAsync("DELETE FROM Orders WHERE OrderID = @orderId", new { orderId });
+        return rows > 0;
+    }
+
+    public async Task<Order?> RelaunchOrderAsync(int orderId, string newStatus, int agentId, string role)
+    {
+        using var conn = _db.CreateConnection();
+        int? agentFilter = role == "Agent" ? agentId : null;
+        var existing = await GetOrderByIdAsync(orderId, agentFilter);
+        if (existing == null) return null;
+
+        await conn.ExecuteAsync(
+            "UPDATE Orders SET Status = @Status, RelaunchedCount = RelaunchedCount + 1, UpdatedAt = GETUTCDATE() WHERE OrderID = @OrderID",
+            new { Status = newStatus, OrderID = orderId });
+
+        return await GetOrderByIdAsync(orderId, null);
+    }
+
+    public async Task<PagedResult<Order>> GetOrdersPagedAsync(
+        int page, int pageSize, string? search, string? status, string? region, int? agentId,
+        int? priority = null, int? objective = null, string? orderType = null)
+    {
+        using var conn = _db.CreateConnection();
+        var offset = (page - 1) * pageSize;
+
+        var where = "WHERE 1=1";
+        if (!string.IsNullOrWhiteSpace(search))
+            where += " AND (o.OrderNumber LIKE @search OR o.ClientName LIKE @search OR o.Location LIKE @search)";
+        if (!string.IsNullOrWhiteSpace(status))
+            where += " AND o.Status = @status";
+        if (!string.IsNullOrWhiteSpace(region))
+            where += " AND o.Region = @region";
+        if (agentId.HasValue)
+            where += " AND o.AgentID = @agentId";
+        if (priority.HasValue)
+            where += " AND o.Priority = @priority";
+        if (objective.HasValue)
+            where += " AND o.Objective = @objective";
+        if (!string.IsNullOrWhiteSpace(orderType))
+            where += " AND o.OrderType = @orderType";
+
+        var countSql = $"SELECT COUNT(*) FROM Orders o {where}";
+        var dataSql = $@"SELECT o.*, u.FullName AS AgentName,
+                         ISNULL((SELECT SUM(DurationMinutes) FROM TimeEntries WHERE OrderID = o.OrderID),0) AS TotalTimeMinutes
+                         FROM Orders o INNER JOIN Users u ON o.AgentID = u.UserID
+                         {where}
+                         ORDER BY o.Priority ASC, o.CreatedAt DESC
+                         OFFSET @offset ROWS FETCH NEXT @pageSize ROWS ONLY";
+
+        var param = new { search = $"%{search}%", status, region, agentId, offset, pageSize, priority, objective, orderType };
+        var total = await conn.ExecuteScalarAsync<int>(countSql, param);
+        var items = await conn.QueryAsync<Order>(dataSql, param);
+
+        return new PagedResult<Order>
+        {
+            Items = items.ToList(),
+            TotalCount = total,
+            Page = page,
+            PageSize = pageSize
+        };
+    }
+}

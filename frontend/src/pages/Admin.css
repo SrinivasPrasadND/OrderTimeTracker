@@ -1,0 +1,326 @@
+/* Auto-extracted static utility classes from Admin.tsx */
+.admin-c1 {
+  @apply p-6 max-w-6xl mx-auto;
+}
+
+.admin-c2 {
+  @apply mb-6;
+}
+
+.admin-c3 {
+  @apply text-2xl font-bold text-slate-800;
+}
+
+.admin-c4 {
+  @apply text-sm text-slate-500 mt-0.5;
+}
+
+.admin-c5 {
+  @apply flex gap-1 mb-6 bg-slate-100 rounded-xl p-1 w-fit;
+}
+
+.admin-c6 {
+  @apply flex justify-end mb-4;
+}
+
+.admin-c7 {
+  @apply flex items-center gap-2 bg-indigo-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition;
+}
+
+.admin-c8 {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden;
+}
+
+.admin-c9 {
+  @apply w-full text-sm;
+}
+
+.admin-c10 {
+  @apply bg-slate-50 border-b;
+}
+
+.admin-c11 {
+  @apply text-left px-4 py-3 font-semibold text-slate-600 text-xs uppercase tracking-wide;
+}
+
+.admin-c12 {
+  @apply border-b border-slate-100;
+}
+
+.admin-c13 {
+  @apply px-4 py-3 font-mono text-xs text-slate-500;
+}
+
+.admin-c14 {
+  @apply px-4 py-3 font-medium text-slate-800;
+}
+
+.admin-c15 {
+  @apply px-4 py-3 text-slate-500 text-xs;
+}
+
+.admin-c16 {
+  @apply px-4 py-3;
+}
+
+.admin-c17 {
+  @apply px-4 py-3 text-xs text-slate-400;
+}
+
+.admin-c18 {
+  @apply flex gap-1;
+}
+
+.admin-c19 {
+  @apply p-1.5 rounded text-slate-400;
+}
+
+.admin-c20 {
+  @apply p-1.5 rounded text-slate-400;
+}
+
+.admin-c21 {
+  @apply space-y-3;
+}
+
+.admin-c22 {
+  @apply bg-white rounded-xl shadow-sm border border-slate-200 p-4;
+}
+
+.admin-c23 {
+  @apply flex items-center justify-between;
+}
+
+.admin-c24 {
+  @apply font-semibold text-slate-800;
+}
+
+.admin-c25 {
+  @apply ml-2 text-xs text-slate-400;
+}
+
+.admin-c26 {
+  @apply flex items-center gap-3;
+}
+
+.admin-c27 {
+  @apply mt-2 flex flex-wrap gap-1.5;
+}
+
+.admin-c28 {
+  @apply text-xs px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-600;
+}
+
+.admin-c29 {
+  @apply text-center py-10 text-slate-400;
+}
+
+.admin-c30 {
+  @apply fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-50 p-4;
+}
+
+.admin-c31 {
+  @apply bg-white rounded-2xl shadow-2xl w-full max-w-md;
+}
+
+.admin-c32 {
+  @apply flex items-center justify-between px-6 py-4 border-b;
+}
+
+.admin-c33 {
+  @apply text-slate-400;
+}
+
+.admin-c34 {
+  @apply p-6 space-y-3;
+}
+
+.admin-c35 {
+  @apply label;
+}
+
+.admin-c36 {
+  @apply input;
+}
+
+.admin-c37 {
+  @apply flex justify-end gap-3 px-6 py-4 border-t;
+}
+
+.admin-c38 {
+  @apply px-4 py-2 text-sm border rounded-lg;
+}
+
+.admin-c39 {
+  @apply px-5 py-2 text-sm bg-indigo-600 text-white rounded-lg font-medium;
+}
+
+.admin-c40 {
+  @apply bg-white rounded-2xl shadow-xl w-full max-w-sm p-6;
+}
+
+.admin-c41 {
+  @apply flex items-center justify-between mb-4;
+}
+
+.admin-c42 {
+  @apply flex justify-end gap-3 mt-4;
+}
+
+.admin-c43 {
+  @apply flex items-center gap-2 text-sm text-slate-500 cursor-pointer select-none;
+}
+
+.admin-c44 {
+  @apply rounded;
+}
+
+.admin-c45 {
+  @apply px-4 py-3 text-xs text-slate-400 font-mono;
+}
+
+.admin-c46 {
+  @apply px-4 py-3 text-slate-500 text-xs max-w-sm;
+}
+
+.admin-c47 {
+  @apply input resize-none;
+}
+
+.admin-tab-btn {
+  @apply flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition;
+}
+
+.admin-tab-btn--active {
+  @apply bg-white shadow text-indigo-600;
+}
+
+.admin-tab-btn--inactive {
+  @apply text-slate-500;
+}
+
+.admin-tab-btn--inactive:hover {
+  @apply text-slate-700;
+}
+
+.admin-role {
+  @apply px-2 py-0.5 rounded-full text-xs font-medium;
+}
+
+.admin-role--admin {
+  @apply bg-red-100 text-red-700;
+}
+
+.admin-role--manager {
+  @apply bg-amber-100 text-amber-700;
+}
+
+.admin-role--agent {
+  @apply bg-emerald-100 text-emerald-700;
+}
+
+.admin-status {
+  @apply text-xs font-medium;
+}
+
+.admin-status--active {
+  @apply text-emerald-600;
+}
+
+.admin-status--inactive {
+  @apply text-red-500;
+}
+
+.admin-toggle {
+  @apply flex items-center gap-1.5 text-xs px-2 py-1 rounded-lg transition;
+}
+
+.admin-toggle--active {
+  @apply text-emerald-700 bg-emerald-50;
+}
+
+.admin-toggle--active:hover {
+  @apply bg-emerald-100;
+}
+
+.admin-toggle--inactive {
+  @apply text-slate-500 bg-slate-100;
+}
+
+.admin-toggle--inactive:hover {
+  @apply bg-slate-200;
+}
+
+.admin-row--inactive {
+  @apply opacity-50;
+}
+
+/* === Pagination === */
+
+.admin-pagination {
+  @apply flex items-center justify-between px-4 py-3 border-t bg-slate-50 text-xs;
+}
+
+.admin-pagination-info {
+  @apply text-slate-500;
+}
+
+.admin-pagination-controls {
+  @apply flex items-center gap-3;
+}
+
+.admin-pagination-btn {
+  @apply p-1.5 rounded transition text-slate-500 hover:bg-slate-200 disabled:opacity-40 disabled:cursor-not-allowed;
+}
+
+.admin-pagination-label {
+  @apply text-slate-600;
+}
+
+/* Extracted variant rules */
+.admin-c7:hover {
+  @apply bg-indigo-700;
+}
+
+.admin-c12:hover {
+  @apply bg-slate-50;
+}
+
+.admin-c19:hover {
+  @apply bg-amber-50;
+}
+
+.admin-c19:hover {
+  @apply text-amber-600;
+}
+
+.admin-c20:hover {
+  @apply bg-red-50;
+}
+
+.admin-c20:hover {
+  @apply text-red-600;
+}
+
+.admin-c38:hover {
+  @apply bg-slate-50;
+}
+
+.admin-c39:hover {
+  @apply bg-indigo-700;
+}
+
+/* === Activities vertical split-tab layout === */
+
+.admin-act-split {
+  @apply flex flex-col gap-4;
+}
+
+.admin-act-sidenav {
+  @apply flex gap-1 bg-slate-100 rounded-xl p-1 w-fit;
+}
+
+.admin-act-content {
+  @apply flex-1 min-w-0;
+}
+

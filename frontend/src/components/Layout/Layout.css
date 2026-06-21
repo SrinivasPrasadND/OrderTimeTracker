@@ -1,0 +1,21 @@
+.layout-root {
+  @apply flex h-screen overflow-hidden bg-slate-50;
+  animation: ui-fade-up 320ms ease-out;
+}
+
+.layout-main {
+  @apply flex-1 overflow-auto;
+  animation: ui-fade-up 420ms ease-out;
+}
+
+/* Auto-extracted static utility classes from Layout.tsx */
+.layout-c1 {
+  @apply flex h-screen overflow-hidden bg-slate-50;
+  animation: ui-fade-up 320ms ease-out;
+}
+
+.layout-c2 {
+  @apply flex-1 overflow-auto;
+  animation: ui-fade-up 420ms ease-out;
+}
+

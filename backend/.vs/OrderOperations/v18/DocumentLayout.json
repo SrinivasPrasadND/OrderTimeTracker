@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E3A70512-FFE8-EB11-0C5B-FEC3144D6D2E}|OrderOperations.API\\OrderOperations.API.csproj|c:\\work\\hackton\\ordertimetracker\\backend\\orderoperations.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E3A70512-FFE8-EB11-0C5B-FEC3144D6D2E}|OrderOperations.API\\OrderOperations.API.csproj|solutionrelative:orderoperations.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3A70512-FFE8-EB11-0C5B-FEC3144D6D2E}|OrderOperations.API\\OrderOperations.API.csproj|c:\\work\\hackton\\ordertimetracker\\backend\\orderoperations.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3A70512-FFE8-EB11-0C5B-FEC3144D6D2E}|OrderOperations.API\\OrderOperations.API.csproj|solutionrelative:orderoperations.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3A70512-FFE8-EB11-0C5B-FEC3144D6D2E}|OrderOperations.API\\OrderOperations.API.csproj|c:\\work\\hackton\\ordertimetracker\\backend\\orderoperations.api\\controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3A70512-FFE8-EB11-0C5B-FEC3144D6D2E}|OrderOperations.API\\OrderOperations.API.csproj|solutionrelative:orderoperations.api\\controllers\\aicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D4E5F6-3333-4444-5555-666677778888}|OrderOperations.Repository\\OrderOperations.Repository.csproj|c:\\work\\hackton\\ordertimetracker\\backend\\orderoperations.repository\\orderoperations.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3D4E5F6-3333-4444-5555-666677778888}|OrderOperations.Repository\\OrderOperations.Repository.csproj|solutionrelative:orderoperations.repository\\orderoperations.repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-2222-3333-4444-555566667777}|OrderOperations.Business\\OrderOperations.Business.csproj|c:\\work\\hackton\\ordertimetracker\\backend\\orderoperations.business\\services\\aiqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-2222-3333-4444-555566667777}|OrderOperations.Business\\OrderOperations.Business.csproj|solutionrelative:orderoperations.business\\services\\aiqueryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E3A70512-FFE8-EB11-0C5B-FEC3144D6D2E}|OrderOperations.API\\OrderOperations.API.csproj|c:\\work\\hackton\\ordertimetracker\\backend\\orderoperations.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E3A70512-FFE8-EB11-0C5B-FEC3144D6D2E}|OrderOperations.API\\OrderOperations.API.csproj|solutionrelative:orderoperations.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.API\\appsettings.json",
+              "RelativeDocumentMoniker": "OrderOperations.API\\appsettings.json",
+              "ToolTip": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.API\\appsettings.json",
+              "RelativeToolTip": "OrderOperations.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-02T13:41:33.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.API\\Program.cs",
+              "RelativeDocumentMoniker": "OrderOperations.API\\Program.cs",
+              "ToolTip": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.API\\Program.cs",
+              "RelativeToolTip": "OrderOperations.API\\Program.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAAAFgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:04:20.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AiController.cs",
+              "DocumentMoniker": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.API\\Controllers\\AiController.cs",
+              "RelativeDocumentMoniker": "OrderOperations.API\\Controllers\\AiController.cs",
+              "ToolTip": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.API\\Controllers\\AiController.cs",
+              "RelativeToolTip": "OrderOperations.API\\Controllers\\AiController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:03:50.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderOperations.Repository.csproj",
+              "DocumentMoniker": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.Repository\\OrderOperations.Repository.csproj",
+              "RelativeDocumentMoniker": "OrderOperations.Repository\\OrderOperations.Repository.csproj",
+              "ToolTip": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.Repository\\OrderOperations.Repository.csproj",
+              "RelativeToolTip": "OrderOperations.Repository\\OrderOperations.Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-02T07:03:24.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AiQueryService.cs",
+              "DocumentMoniker": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.Business\\Services\\AiQueryService.cs",
+              "RelativeDocumentMoniker": "OrderOperations.Business\\Services\\AiQueryService.cs",
+              "ToolTip": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.Business\\Services\\AiQueryService.cs",
+              "RelativeToolTip": "OrderOperations.Business\\Services\\AiQueryService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T07:02:01.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "OrderOperations.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Work\\Hackton\\OrderTimeTracker\\backend\\OrderOperations.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "OrderOperations.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAqwFsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T06:02:12.529Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

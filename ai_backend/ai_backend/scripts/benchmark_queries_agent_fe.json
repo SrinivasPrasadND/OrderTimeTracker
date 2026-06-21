@@ -1,0 +1,14 @@
+[
+  "How many orders is Anjali Sharma handling?",
+  "How many active orders are assigned to Anjali Sharma?",
+  "Show all agents with their current order counts.",
+  "Which agent is handling the highest number of active orders?",
+  "How many orders has Rahul Mehta handled?",
+  "Show top 5 agents by order count.",
+  "How many field engineers are active in EMEA?",
+  "How many field engineers are active in APAC?",
+  "Show active field engineers by region.",
+  "How many orders are assigned to each field engineer?",
+  "Which field engineer has the most open orders?",
+  "Show field engineer workload split by status."
+]

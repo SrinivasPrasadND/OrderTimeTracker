@@ -1,0 +1,498 @@
+.sidebar {
+  @apply flex flex-col h-screen sticky top-0 shrink-0 bg-slate-900 text-slate-100 transition-all duration-200 overflow-hidden;
+  animation: sidebar-in 380ms ease-out;
+}
+
+.sidebar--collapsed {
+  @apply w-16;
+}
+
+.sidebar--expanded {
+  @apply w-60;
+}
+
+.sidebar-brand {
+  @apply flex items-center border-b border-slate-700 py-5;
+  animation: ui-fade-up 340ms ease-out;
+}
+
+.sidebar-brand--collapsed {
+  @apply justify-center px-0;
+}
+
+.sidebar-brand--expanded {
+  @apply justify-between px-4;
+}
+
+.sidebar-brand-left {
+  @apply flex items-center gap-2 min-w-0;
+}
+
+.sidebar-brand-badge {
+  @apply w-8 h-8 rounded-lg bg-indigo-500 flex items-center justify-center text-white font-bold text-sm shrink-0;
+}
+
+.sidebar-brand-text {
+  @apply min-w-0;
+}
+
+.sidebar-brand-title {
+  @apply font-semibold text-sm leading-none;
+}
+
+.sidebar-brand-subtitle {
+  @apply text-[10px] text-slate-400 mt-0.5;
+}
+
+.sidebar-icon-btn {
+  @apply p-1 rounded text-slate-400 transition-colors shrink-0;
+}
+
+.sidebar-expand-btn {
+  @apply mx-auto my-2 p-1.5 rounded text-slate-400 transition-colors;
+}
+
+.sidebar-user-wrap {
+  @apply relative border-b border-slate-700;
+}
+
+.sidebar-user-wrap--collapsed {
+  @apply flex justify-center py-3;
+}
+
+.sidebar-user-wrap--expanded {
+  @apply px-5 py-3;
+}
+
+.sidebar-user-btn {
+  @apply flex items-center rounded-lg transition-colors p-1 -m-1 w-full;
+}
+
+.sidebar-user-btn--collapsed {
+  @apply justify-center;
+}
+
+.sidebar-user-btn--expanded {
+  @apply gap-2;
+}
+
+.sidebar-user-avatar {
+  @apply w-7 h-7 rounded-full bg-indigo-600 flex items-center justify-center text-xs font-semibold shrink-0;
+}
+
+.sidebar-user-info {
+  @apply min-w-0 text-left;
+}
+
+.sidebar-user-name {
+  @apply text-xs font-medium truncate max-w-[130px];
+}
+
+.sidebar-role-pill {
+  @apply text-[10px] px-1.5 py-0.5 rounded-full font-medium;
+}
+
+.sidebar-role-pill--admin {
+  @apply bg-red-500/20 text-red-300;
+}
+
+.sidebar-role-pill--manager {
+  @apply bg-amber-500/20 text-amber-300;
+}
+
+.sidebar-role-pill--agent {
+  @apply bg-emerald-500/20 text-emerald-300;
+}
+
+.sidebar-nav {
+  @apply flex-1 py-4 px-2 space-y-1 overflow-y-auto;
+}
+
+.sidebar-nav-link {
+  @apply flex items-center gap-3 px-2.5 py-2.5 rounded-lg text-sm font-medium transition-colors;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+  animation: nav-item-in 280ms ease both;
+}
+
+.sidebar-nav-link--collapsed {
+  @apply justify-center;
+}
+
+.sidebar-nav-link--active {
+  @apply bg-indigo-600 text-white;
+}
+
+.sidebar-nav-link--inactive {
+  @apply text-slate-400;
+}
+
+.sidebar-nav-icon {
+  @apply shrink-0;
+}
+
+.sidebar-nav-label {
+  @apply flex-1;
+}
+
+.sidebar-nav-chevron {
+  @apply opacity-40;
+}
+
+.sidebar-footer {
+  @apply p-2 border-t border-slate-700;
+}
+
+.sidebar-signout-btn {
+  @apply flex items-center gap-3 w-full px-2.5 py-2.5 rounded-lg text-sm font-medium text-slate-400 transition-colors;
+  transition: background-color 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.sidebar-signout-btn--collapsed {
+  @apply justify-center;
+}
+
+.sidebar-modal-overlay {
+  @apply fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-50 p-4;
+}
+
+.sidebar-modal {
+  @apply bg-white rounded-2xl shadow-2xl w-full max-w-sm overflow-hidden;
+}
+
+.sidebar-modal-header {
+  @apply bg-indigo-600 px-6 py-5 flex items-center gap-4;
+}
+
+.sidebar-modal-avatar {
+  @apply w-14 h-14 rounded-full bg-white/20 flex items-center justify-center text-white font-bold text-xl shrink-0;
+}
+
+.sidebar-modal-user {
+  @apply min-w-0;
+}
+
+.sidebar-modal-name {
+  @apply text-base font-semibold text-white truncate;
+}
+
+.sidebar-modal-role {
+  @apply text-xs px-2 py-0.5 rounded-full font-medium mt-1 inline-block;
+}
+
+.sidebar-modal-role--admin {
+  @apply bg-red-500/30 text-red-100;
+}
+
+.sidebar-modal-role--manager {
+  @apply bg-amber-400/30 text-amber-100;
+}
+
+.sidebar-modal-role--agent {
+  @apply bg-emerald-400/30 text-emerald-100;
+}
+
+.sidebar-modal-close {
+  @apply ml-auto p-1 rounded-lg text-white/70 transition-colors shrink-0;
+}
+
+.sidebar-modal-body {
+  @apply px-6 py-5 space-y-4;
+}
+
+.sidebar-modal-row {
+  @apply flex items-center gap-3;
+}
+
+.sidebar-modal-row-icon-wrap {
+  @apply w-8 h-8 rounded-lg bg-slate-100 flex items-center justify-center shrink-0;
+}
+
+.sidebar-modal-row-icon {
+  @apply text-slate-500;
+}
+
+.sidebar-modal-row-label {
+  @apply text-[10px] text-slate-400 uppercase tracking-wide font-medium;
+}
+
+.sidebar-modal-row-value {
+  @apply text-sm text-slate-700;
+}
+
+.sidebar-modal-footer {
+  @apply px-6 py-4 border-t border-slate-100 flex justify-between items-center;
+}
+
+.sidebar-modal-btn-secondary {
+  @apply px-4 py-2 text-sm rounded-lg border border-slate-200 text-slate-600 transition-colors;
+}
+
+.sidebar-modal-btn-danger {
+  @apply flex items-center gap-2 px-4 py-2 text-sm bg-red-50 text-red-600 rounded-lg font-medium transition-colors;
+}
+
+/* Auto-extracted static utility classes from Sidebar.tsx */
+.sidebar-c1 {
+  @apply flex items-center gap-2 min-w-0;
+}
+
+.sidebar-c2 {
+  @apply w-8 h-8 rounded-lg bg-indigo-500 flex items-center justify-center text-white font-bold text-sm shrink-0;
+}
+
+/* Logo sizes */
+.sidebar-logo--expanded {
+  @apply h-8 w-auto object-contain shrink-0;
+}
+
+.sidebar-logo--collapsed {
+  @apply h-8 w-8 object-contain shrink-0;
+}
+
+.sidebar-c3 {
+  @apply min-w-0;
+}
+
+.sidebar-c4 {
+  @apply font-semibold text-sm leading-none;
+}
+
+.sidebar-c5 {
+  @apply text-[10px] text-slate-400 mt-0.5;
+}
+
+.sidebar-c6 {
+  @apply p-1 rounded text-slate-400 transition-colors shrink-0;
+}
+
+.sidebar-c7 {
+  @apply mx-auto my-2 p-1.5 rounded text-slate-400 transition-colors;
+}
+
+.sidebar-c8 {
+  @apply w-7 h-7 rounded-full bg-indigo-600 flex items-center justify-center text-xs font-semibold shrink-0;
+}
+
+.sidebar-c9 {
+  @apply min-w-0 text-left;
+}
+
+.sidebar-c10 {
+  @apply text-xs font-medium truncate max-w-[130px];
+}
+
+.sidebar-c11 {
+  @apply flex-1 py-4 px-2 space-y-1 overflow-y-auto;
+}
+
+.sidebar-c12 {
+  @apply shrink-0;
+}
+
+.sidebar-c13 {
+  @apply flex-1;
+}
+
+.sidebar-c14 {
+  @apply opacity-40;
+}
+
+.sidebar-c15 {
+  @apply p-2 border-t border-slate-700;
+}
+
+.sidebar-c16 {
+  @apply fixed inset-0 bg-black/40 backdrop-blur-sm flex items-center justify-center z-50 p-4;
+}
+
+.sidebar-c17 {
+  @apply bg-white rounded-2xl shadow-2xl w-full max-w-sm overflow-hidden;
+  animation: ui-pop-in 180ms ease-out;
+}
+
+.sidebar-nav-link:nth-child(1) {
+  animation-delay: 40ms;
+}
+
+.sidebar-nav-link:nth-child(2) {
+  animation-delay: 80ms;
+}
+
+.sidebar-nav-link:nth-child(3) {
+  animation-delay: 120ms;
+}
+
+.sidebar-nav-link:nth-child(4) {
+  animation-delay: 160ms;
+}
+
+.sidebar-nav-link:nth-child(5) {
+  animation-delay: 200ms;
+}
+
+.sidebar-c18 {
+  @apply bg-indigo-600 px-6 py-5 flex items-center gap-4;
+}
+
+.sidebar-c19 {
+  @apply w-14 h-14 rounded-full bg-white/20 flex items-center justify-center text-white font-bold text-xl shrink-0;
+}
+
+.sidebar-c20 {
+  @apply text-base font-semibold text-white truncate;
+}
+
+.sidebar-c21 {
+  @apply ml-auto p-1 rounded-lg text-white/70 transition-colors shrink-0;
+}
+
+.sidebar-c22 {
+  @apply px-6 py-5 space-y-4;
+}
+
+.sidebar-c23 {
+  @apply flex items-center gap-3;
+}
+
+.sidebar-c24 {
+  @apply w-8 h-8 rounded-lg bg-slate-100 flex items-center justify-center shrink-0;
+}
+
+.sidebar-c25 {
+  @apply text-slate-500;
+}
+
+.sidebar-c26 {
+  @apply text-[10px] text-slate-400 uppercase tracking-wide font-medium;
+}
+
+.sidebar-c27 {
+  @apply text-sm text-slate-700;
+}
+
+.sidebar-c28 {
+  @apply px-6 py-4 border-t border-slate-100 flex justify-between items-center;
+}
+
+.sidebar-c29 {
+  @apply px-4 py-2 text-sm rounded-lg border border-slate-200 text-slate-600 transition-colors;
+}
+
+.sidebar-c30 {
+  @apply flex items-center gap-2 px-4 py-2 text-sm bg-red-50 text-red-600 rounded-lg font-medium transition-colors;
+}
+
+/* Extracted variant rules */
+.sidebar-icon-btn:hover {
+  @apply bg-slate-700;
+}
+
+.sidebar-icon-btn:hover {
+  @apply text-slate-100;
+}
+
+.sidebar-expand-btn:hover {
+  @apply bg-slate-700;
+}
+
+.sidebar-expand-btn:hover {
+  @apply text-slate-100;
+}
+
+.sidebar-user-btn:hover {
+  @apply bg-slate-800;
+  transform: translateY(-1px);
+}
+
+.sidebar-nav-link--inactive:hover {
+  @apply bg-slate-800;
+}
+
+.sidebar-nav-link--inactive:hover {
+  @apply text-slate-100;
+  transform: translateX(2px);
+}
+
+.sidebar-nav-link--active:hover {
+  transform: translateX(2px);
+}
+
+.sidebar-signout-btn:hover {
+  @apply bg-slate-800;
+}
+
+.sidebar-signout-btn:hover {
+  @apply text-red-400;
+  transform: translateY(-1px);
+}
+
+.sidebar-modal-close:hover {
+  @apply bg-white/10;
+}
+
+.sidebar-modal-close:hover {
+  @apply text-white;
+}
+
+.sidebar-modal-btn-secondary:hover {
+  @apply bg-slate-50;
+}
+
+.sidebar-modal-btn-danger:hover {
+  @apply bg-red-100;
+}
+
+.sidebar-c6:hover {
+  @apply bg-slate-700;
+}
+
+.sidebar-c6:hover {
+  @apply text-slate-100;
+}
+
+.sidebar-c7:hover {
+  @apply bg-slate-700;
+}
+
+.sidebar-c7:hover {
+  @apply text-slate-100;
+}
+
+.sidebar-c21:hover {
+  @apply bg-white/10;
+}
+
+.sidebar-c21:hover {
+  @apply text-white;
+}
+
+.sidebar-c29:hover {
+  @apply bg-slate-50;
+}
+
+.sidebar-c30:hover {
+  @apply bg-red-100;
+}
+
+@keyframes sidebar-in {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes nav-item-in {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
